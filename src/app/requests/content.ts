@@ -151,6 +151,7 @@ export const requests: readonly Request[] = [
   },
   {
     id: "software-factory",
+    hidden: true,
     title: "A Software Factory",
     by: "saurabh-plum",
     track: "ai-tools",
@@ -167,14 +168,15 @@ export const requests: readonly Request[] = [
     by: "saurabh-plum",
     track: "ai-tools",
     request: "Product refinery.",
-    pitch: "Take the raw signal a product team drowns in (support tickets, sales calls, user interviews, usage data) and refine it into clear, prioritised problems worth building.",
+    pitch: "Turn scattered product evidence (tickets, research, analytics, sales feedback) into fixes with an explicit bet on which metric moves, then measure what shipped and learn from it. Not another tool that writes requirements.",
     waysIn: [
-      "Feed it a pile of real tickets or call notes and get back a ranked list of problems, each with evidence.",
-      "Turn the top problem into a one-page spec a team could start on.",
+      "Pick one recurring problem, like onboarding drop-off. Connect the evidence and propose a fix with a bet: which metric moves, by how much, by when.",
+      "Track one shipped fix against its metric. Report whether it worked and what to try next.",
     ],
   },
   {
     id: "eval-designer",
+    hidden: true,
     title: "An Eval Designer",
     by: "saurabh-plum",
     track: "ai-tools",
